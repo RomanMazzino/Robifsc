@@ -2,9 +2,9 @@
 
 java -jar ./robocode.jar
 
-sed -i 's/\. \.\/set_java_options\.sh/\.\/set_java_options\.sh/g' '/home/aluno/robocode/robocode.sh'
+sed -i 's/\. \.\/set_java_options\.sh/\.\/set_java_options\.sh/g' "$HOME/robocode/robocode.sh"
 
-mkdir /home/aluno/robocode/robots/sumbregor
-ln -f "$(pwd)/Sumbregor.java" /home/aluno/robocode/robots/sumbregor/Sumbregor.java
+mkdir -p "$HOME/robocode/robots/sumbregor"
+ln -f "$(pwd)/Sumbregor.java" "$HOME/robocode/robots/sumbregor/Sumbregor.java"
 
-/home/aluno/robocode/robocode.sh
+"$HOME/robocode/robocode.sh"
